@@ -3,8 +3,8 @@
 // To hide a video or fix a language/title, edit src/song-overrides.json.
 
 const hindi = [
-  { id: "7nGlbExIODg", title: "सिलसिले", views: 762 },
-  { id: "lm-7TfyzXlw", title: "मीठी मखमली छाँव", views: 1700 },
+  { id: "7nGlbExIODg", title: "सिलसिले", views: 898 },
+  { id: "lm-7TfyzXlw", title: "मीठी मखमली छाँव", views: 1710 },
   { id: "UQ5-JpW6-wU", title: "सिंदूरी अनुराग", views: 1330 },
   { id: "y9QTYxh7_aw", title: "Tujh Mein Basa Hai Pyaar Mera", views: 8810 },
   { id: "ShkP5fqS4KI", title: "मेरी जान की कसम", views: 806 },
@@ -43,10 +43,10 @@ const hindi = [
 ];
 
 const english = [
-  { id: "EXSgHfcY3lE", title: "The Way You Look at Me", views: 1450 },
-  { id: "La0zUp9Se5M", title: "Tangible Skin", views: 746 },
-  { id: "Qi--c7WJmP0", title: "Sole Desire", views: 1790 },
-  { id: "_5j4eh-ZpVc", title: "Made for the Spotlight", views: 6620 },
+  { id: "EXSgHfcY3lE", title: "The Way You Look at Me", views: 1470 },
+  { id: "La0zUp9Se5M", title: "Tangible Skin", views: 747 },
+  { id: "Qi--c7WJmP0", title: "Sole Desire", views: 1810 },
+  { id: "_5j4eh-ZpVc", title: "Made for the Spotlight", views: 6650 },
   { id: "GC62GWF5zCo", title: "When Snow Turns to Fire", views: 1550 },
   { id: "fdXH5_qR0-Y", title: "More Than Words", views: 6700 },
   { id: "YHEBCQEQc-c", title: "When The Light Fades Low", views: 10700 },
@@ -104,7 +104,7 @@ const english = [
 ];
 
 const spanish = [
-  { id: "RfJJCvH5T1A", title: "Carta Que Nunca Te Di", views: 270 },
+  { id: "RfJJCvH5T1A", title: "Carta Que Nunca Te Di", views: 279 },
   { id: "VmzXLEROu7w", title: "Sin Saber Escribir Amor", views: 2270 },
   { id: "CwFLGK00Q1c", title: "Más Que Palabras", views: 2560 },
   { id: "_VGZa8cBt6Y", title: "La Fiesta de Mi Corazón", views: 12500 },
@@ -141,24 +141,24 @@ const spanish = [
 
 // Shorts (lang = hindi | english | spanish)
 const shorts = [
-  { id: "bf3ALRauSNQ", title: "धड़कनें चुरा के", lang: "hindi", views: 517 },
-  { id: "BxP8KT5alI0", title: "रेशमी ख़ामोशी", lang: "hindi", views: 20600 },
-  { id: "CecgUhDtrYY", title: "Se Me Olvida el Mundo", lang: "spanish", views: 5510 },
-  { id: "rEwdA3XuVak", title: "एन्ना सोना दिल मेरा", lang: "hindi", views: 1310 },
-  { id: "aN2uXeUJ1Lo", title: "बेफिक्र", lang: "hindi", views: 1570 },
+  { id: "bf3ALRauSNQ", title: "धड़कनें चुरा के", lang: "hindi", views: 528 },
+  { id: "BxP8KT5alI0", title: "रेशमी ख़ामोशी", lang: "hindi", views: 21400 },
+  { id: "CecgUhDtrYY", title: "Se Me Olvida el Mundo", lang: "spanish", views: 5830 },
+  { id: "rEwdA3XuVak", title: "एन्ना सोना दिल मेरा", lang: "hindi", views: 1320 },
+  { id: "aN2uXeUJ1Lo", title: "बेफिक्र", lang: "hindi", views: 1580 },
   { id: "iftv_O-JT0o", title: "Let Them Talk", lang: "english", views: 1380 },
   { id: "Ha7rksyo4Tw", title: "इतना भी क्या रूठना", lang: "hindi", views: 225000 },
   { id: "nf9uzYXxIos", title: "Un Refugio", lang: "spanish", views: 28800 },
-  { id: "DDEtgiTsSFE", title: "Before the Sky Turns Blue", lang: "english", views: 14400 },
+  { id: "DDEtgiTsSFE", title: "Before the Sky Turns Blue", lang: "english", views: 14500 },
   { id: "l5qJZ5UKYDY", title: "भीगी भीगी हवा", lang: "hindi", views: 86300 },
-  { id: "TFePDr1p8m8", title: "चुपके से", lang: "hindi", views: 73400 },
+  { id: "TFePDr1p8m8", title: "चुपके से", lang: "hindi", views: 73500 },
   { id: "mrNzeTfJg1M", title: "Until I See Your Face", lang: "english", views: 5590 },
   { id: "KdQkjbbwDXc", title: "Mírame Bien", lang: "spanish", views: 8620 },
   { id: "8jfKdEl8UNE", title: "नज़र का जादू", lang: "hindi", views: 4000 },
   { id: "OsY2HR6UunU", title: "Poema De Un Instante", lang: "spanish", views: 4480 },
   { id: "abjfQNKYsTk", title: "Stay till the Morning", lang: "english", views: 15400 },
   { id: "AgYfJo7vKDE", title: "When You Light the Sky", lang: "english", views: 50200 },
-  { id: "3xtZ51InKys", title: "Tus miradas me encienden el alma", lang: "spanish", views: 4710 },
+  { id: "3xtZ51InKys", title: "Tus miradas me encienden el alma", lang: "spanish", views: 4720 },
   { id: "3wNiBOtOOpA", title: "Dime por qué", lang: "spanish", views: 4120 },
   { id: "Xp7lmDbeSm0", title: "ख़त नहीं, दिल भेजूँ", lang: "hindi", views: 323000 },
   { id: "-Bv5KAiw_g4", title: "Without You, I Am Empty", lang: "english", views: 5240 },
@@ -178,7 +178,7 @@ const shorts = [
   { id: "S4YhPWF7ZVs", title: "Ay corazón, me tienes temblando", lang: "spanish", views: 22100 },
   { id: "92dgyw4ufeE", title: "Where My Heart Begins", lang: "english", views: 21200 },
   { id: "zpVf_U8F0aQ", title: "शाम की परछाईं", lang: "hindi", views: 23600 },
-  { id: "PS27C7aSlro", title: "Cuando Mi Alma Te Nombra", lang: "spanish", views: 44800 },
+  { id: "PS27C7aSlro", title: "Cuando Mi Alma Te Nombra", lang: "spanish", views: 45000 },
   { id: "CEx6R5HhLUM", title: "रात की रोशनी", lang: "hindi", views: 26300 },
   { id: "AN18ic7QzMw", title: "Something Between Us", lang: "english", views: 18200 },
   { id: "qZ3_gkwzNjE", title: "Cuando Te Acercas", lang: "spanish", views: 31100 },
@@ -190,7 +190,7 @@ const shorts = [
   { id: "47EXEYnlvrw", title: "Souls Without End", lang: "english", views: 20300 },
   { id: "vwxVBXSFTVQ", title: "Cuando Tú Pasas", lang: "spanish", views: 19000 },
   { id: "7rgQXp4KNfM", title: "नज़रें मिली तो", lang: "hindi", views: 742000 },
-  { id: "GrNbmtaGqzM", title: "You're not mine", lang: "english", views: 34900 },
+  { id: "GrNbmtaGqzM", title: "You're not mine", lang: "english", views: 35000 },
   { id: "4QOxLMGJllI", title: "Algo Entre los Dos", lang: "spanish", views: 18900 },
   { id: "AKZepYI8n70", title: "एक अजनबी सी राह में", lang: "hindi", views: 23700 },
   { id: "ObwN8v-KRqM", title: "Lose the Ground", lang: "english", views: 16800 },
