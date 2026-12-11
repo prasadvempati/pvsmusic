@@ -3,6 +3,7 @@ import react from "@vitejs/plugin-react";
 import fs from "node:fs";
 import path from "node:path";
 import { pathToFileURL } from "node:url";
+import { writeSeoPages, LANG, songPath } from "./scripts/seo-pages.mjs";
 
 const SITE = "https://www.pvsmusic.com";
 const LANG_CODE = { hindi: "hi", english: "en", spanish: "es" };
@@ -31,7 +32,8 @@ function songCatalogSeo() {
           "@type": "MusicRecording",
           name: s.title,
           byArtist: { "@type": "MusicGroup", name: "PVS Music" },
-          url: `https://www.youtube.com/watch?v=${s.id}`,
+          url: `${SITE}${songPath(s.id)}`,
+          sameAs: [`https://www.youtube.com/watch?v=${s.id}`],
           image: `https://i.ytimg.com/vi/${s.id}/hq720.jpg`,
           inLanguage: LANG_CODE[s.lang],
         };
@@ -56,9 +58,9 @@ function songCatalogSeo() {
 
       const section = (lang) => `
       <section>
-        <h2>${LANG_NAME[lang]} songs</h2>
+        <h2><a href="/${LANG[lang].slug}">${LANG_NAME[lang]} songs</a></h2>
         <ul>${songs[lang]
-          .map((s) => `<li><a href="https://www.youtube.com/watch?v=${s.id}">${esc(s.title)}</a></li>`)
+          .map((s) => `<li><a href="${songPath(s.id)}">${esc(s.title)}</a></li>`)
           .join("")}</ul>
       </section>`;
       const shorts = `
@@ -81,12 +83,10 @@ function songCatalogSeo() {
         .replace("<!--SONG_CATALOG_JSONLD-->", ld)
         .replace("<!--SONG_LIST_HTML-->", list);
     },
-    // Keep sitemap lastmod current so Google re-crawls after new uploads.
+    // Static song + language pages, full sitemap.xml and robots.txt.
     writeBundle(opts) {
-      const out = path.join(opts.dir || "dist", "sitemap.xml");
-      if (!fs.existsSync(out)) return;
-      const today = new Date().toISOString().slice(0, 10);
-      fs.writeFileSync(out, fs.readFileSync(out, "utf8").replace(/<lastmod>[^<]*<\/lastmod>/, `<lastmod>${today}</lastmod>`));
+      const r = writeSeoPages(songs, opts.dir || "dist");
+      this.info?.(`SEO pages: ${r.songPages} song pages, ${r.urls} sitemap URLs`);
     },
   };
 }
