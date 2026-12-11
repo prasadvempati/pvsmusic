@@ -269,6 +269,19 @@ export function writeSeoPages(songs, outDir) {
       .join("\n") +
     `\n</urlset>\n`;
   fs.writeFileSync(path.join(outDir, "sitemap.xml"), sitemap);
+  fs.writeFileSync(
+    path.join(outDir, "404.html"),
+    page({
+      lang: "en",
+      title: "Page not found – PVS Music",
+      desc: "This page doesn't exist. Browse original Hindi, English and Spanish songs by PVS Music.",
+      canonical: `${SITE}/`,
+      image: `${SITE}/og-image.jpg`,
+      ogType: "website",
+      head: '<meta name="robots" content="noindex" />',
+      body: `<h1>Page not found</h1><p class="sub">That page doesn't exist, but the music does.</p><div class="btns">${LANGS.map((l) => `<a class="btn ghost" href="/${LANG[l].slug}">${LANG[l].name} songs</a>`).join("")}<a class="btn primary" href="/">Home</a></div>`,
+    }).replace('<meta name="robots" content="index, follow, max-image-preview:large" />\n', "")
+  );
   fs.writeFileSync(path.join(outDir, "robots.txt"), `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`);
   return { songPages: count, urls: urls.length };
 }
