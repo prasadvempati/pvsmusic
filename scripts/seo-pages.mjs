@@ -9,6 +9,10 @@
 import fs from "node:fs";
 import path from "node:path";
 
+let ROMAN = {};
+const rom = (s) => ROMAN[s.title] || "";
+const fullTitle = (s) => (rom(s) ? `${s.title} (${rom(s)})` : s.title);
+
 export const SITE = "https://www.pvsmusic.com";
 const YT_CHANNEL = "https://www.youtube.com/@pvs4001";
 const LANGS = ["hindi", "english", "spanish"];
@@ -136,14 +140,14 @@ ${body}
 }
 
 const card = (s) =>
-  `<a class="card" href="${songPath(s.id)}"><img src="${thumb(s.id)}" alt="${esc(s.title)} – PVS Music" loading="lazy" width="480" height="270" /><span>${esc(s.title)}</span>${s.views ? `<small>${fmtViews(s.views)} views on YouTube</small>` : ""}</a>`;
+  `<a class="card" href="${songPath(s.id)}"><img src="${thumb(s.id)}" alt="${esc(s.title)} – PVS Music" loading="lazy" width="480" height="270" /><span>${esc(s.title)}${rom(s) ? `<br><em style="color:var(--muted);font-style:normal;font-size:13px">${esc(rom(s))}</em>` : ""}</span>${s.views ? `<small>${fmtViews(s.views)} views on YouTube</small>` : ""}</a>`;
 
 function songPage(s, lang, list) {
   const L = LANG[lang];
   const url = SITE + songPath(s.id);
   const yt = `https://www.youtube.com/watch?v=${s.id}`;
-  const title = `${s.title} – PVS Music | ${L.label}`;
-  const desc = L.songDesc(s.title);
+  const title = `${fullTitle(s)} – PVS Music | ${L.label}`;
+  const desc = L.songDesc(fullTitle(s));
   const idx = list.findIndex((x) => x.id === s.id);
   // Neighbours in the catalog first (keeps links spread evenly), then fill.
   const more = [...list.slice(idx + 1), ...list.slice(0, idx)].slice(0, 12);
@@ -153,6 +157,7 @@ function songPage(s, lang, list) {
       "@context": "https://schema.org",
       "@type": "MusicRecording",
       name: s.title,
+      ...(rom(s) ? { alternateName: rom(s) } : {}),
       url,
       inLanguage: L.code,
       image: thumb(s.id),
@@ -168,6 +173,25 @@ function songPage(s, lang, list) {
           }
         : {}),
     },
+    ...(s.date
+      ? [
+          {
+            "@context": "https://schema.org",
+            "@type": "VideoObject",
+            name: `${fullTitle(s)} – PVS Music`,
+            description: desc,
+            thumbnailUrl: [thumb(s.id), `https://i.ytimg.com/vi/${s.id}/hq720.jpg`],
+            uploadDate: s.date,
+            embedUrl: `https://www.youtube.com/embed/${s.id}`,
+            url,
+            inLanguage: L.code,
+            publisher: { "@type": "Organization", name: "PVS Music", url: SITE + "/" },
+            ...(s.views
+              ? { interactionStatistic: { "@type": "InteractionCounter", interactionType: "https://schema.org/WatchAction", userInteractionCount: s.views } }
+              : {}),
+          },
+        ]
+      : []),
     {
       "@context": "https://schema.org",
       "@type": "BreadcrumbList",
@@ -182,6 +206,7 @@ function songPage(s, lang, list) {
   const body = `
 <div class="crumbs"><a href="/">PVS Music</a> › <a href="/${L.slug}">${L.name} songs</a> › ${esc(s.title)}</div>
 <h1>${esc(s.title)}</h1>
+${rom(s) ? `<p style="font-size:20px;color:var(--gold-l);margin-bottom:4px">${esc(rom(s))}</p>` : ""}
 <p class="sub">${L.label} by PVS Music${s.views ? ` · ${fmtViews(s.views)} views on YouTube` : ""}</p>
 <div class="player" data-id="${s.id}" data-title="${esc(s.title)}" role="button" aria-label="Play ${esc(s.title)}">
   <img src="https://i.ytimg.com/vi/${s.id}/hq720.jpg" onerror="this.onerror=null;this.src='${thumb(s.id)}'" alt="${esc(s.title)} – PVS Music" width="1280" height="720" />
@@ -245,6 +270,11 @@ function hubPage(lang, list) {
 }
 
 export function writeSeoPages(songs, outDir) {
+  try {
+    ROMAN = JSON.parse(fs.readFileSync(new URL("../src/song-romanized.json", import.meta.url), "utf8"));
+  } catch {
+    ROMAN = {};
+  }
   const today = new Date().toISOString().slice(0, 10);
   const urls = [
     { loc: `${SITE}/`, freq: "daily", pri: "1.0" },

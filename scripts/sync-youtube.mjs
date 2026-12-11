@@ -151,7 +151,8 @@ async function main() {
     if (bucket === "shorts" && !lang) lang = detectLanguage({ title });
     if (overrides.title?.[v.id]) title = overrides.title[v.id];
     const views = roundViews(+v.statistics?.viewCount || 0);
-    const entry = bucket === "shorts" ? { id: v.id, title, lang, views } : { id: v.id, title, views };
+    const date = (sn.publishedAt || "").slice(0, 10);
+    const entry = bucket === "shorts" ? { id: v.id, title, lang, views } : { id: v.id, title, views, date };
     (out[bucket] || out.english).push(entry);
   }
 
@@ -168,7 +169,7 @@ async function main() {
   const fmt = (arr) =>
     arr
       .map((s) =>
-        `  { id: "${s.id}", title: ${JSON.stringify(s.title)}${s.lang ? `, lang: "${s.lang}"` : ""}${s.views ? `, views: ${s.views}` : ""} },`)
+        `  { id: "${s.id}", title: ${JSON.stringify(s.title)}${s.lang ? `, lang: "${s.lang}"` : ""}${s.views ? `, views: ${s.views}` : ""}${s.date ? `, date: "${s.date}"` : ""} },`)
       .join("\n");
   const file = `// PVS Music – Song Catalog
 // Updated automatically from YouTube by scripts/sync-youtube.mjs.
