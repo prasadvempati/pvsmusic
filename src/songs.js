@@ -3,14 +3,14 @@
 // To hide a video or fix a language/title, edit src/song-overrides.json.
 
 const hindi = [
-  { id: "20xaKZWGC1E", title: "चाहत की चुभन (तेरी बेरी के नीचे)", views: 1180, date: "2026-12-11" },
+  { id: "20xaKZWGC1E", title: "चाहत की चुभन (तेरी बेरी के नीचे)", views: 1190, date: "2026-12-11" },
   { id: "r-GvnBgZ-4I", title: "वहम या सच", views: 1580, date: "2026-12-04" },
   { id: "7nGlbExIODg", title: "सिलसिले", views: 1980, date: "2026-11-27" },
   { id: "lm-7TfyzXlw", title: "मीठी मखमली छाँव", views: 1810, date: "2026-11-08" },
   { id: "UQ5-JpW6-wU", title: "सिंदूरी अनुराग", views: 1340, date: "2026-10-03" },
   { id: "y9QTYxh7_aw", title: "Tujh Mein Basa Hai Pyaar Mera", views: 10400, date: "2026-09-22" },
-  { id: "ShkP5fqS4KI", title: "मेरी जान की कसम", views: 851, date: "2026-08-11" },
-  { id: "5U7DTris3cg", title: "मेरा सुकून", views: 4000, date: "2026-07-22" },
+  { id: "ShkP5fqS4KI", title: "मेरी जान की कसम", views: 941, date: "2026-08-11" },
+  { id: "5U7DTris3cg", title: "मेरा सुकून", views: 4020, date: "2026-07-22" },
   { id: "8LBJjVacSgg", title: "तेरे संग रहूँगी", views: 9940, date: "2026-07-16" },
   { id: "kV2u3UqTw3E", title: "इश्क़ की मन्नत", views: 2570, date: "2026-07-03" },
   { id: "B9WYEbXdP9s", title: "तेरी आँखों ने", views: 4880, date: "2026-06-19" },
@@ -45,16 +45,16 @@ const hindi = [
 ];
 
 const english = [
-  { id: "gbb1DPXtgHw", title: "If Someone Like You", views: 796, date: "2026-12-11" },
+  { id: "gbb1DPXtgHw", title: "If Someone Like You", views: 803, date: "2026-12-11" },
   { id: "b7jKCzHdxKY", title: "Fire Before It Burned", views: 1190, date: "2026-12-04" },
   { id: "EXSgHfcY3lE", title: "The Way You Look at Me", views: 1630, date: "2026-11-10" },
   { id: "La0zUp9Se5M", title: "Tangible Skin", views: 764, date: "2026-10-30" },
   { id: "Qi--c7WJmP0", title: "Sole Desire", views: 2020, date: "2026-10-10" },
-  { id: "_5j4eh-ZpVc", title: "Made for the Spotlight", views: 8820, date: "2026-10-05" },
+  { id: "_5j4eh-ZpVc", title: "Made for the Spotlight", views: 8930, date: "2026-10-05" },
   { id: "GC62GWF5zCo", title: "When Snow Turns to Fire", views: 1570, date: "2026-09-19" },
-  { id: "fdXH5_qR0-Y", title: "More Than Words", views: 7600, date: "2026-09-11" },
+  { id: "fdXH5_qR0-Y", title: "More Than Words", views: 7610, date: "2026-09-11" },
   { id: "YHEBCQEQc-c", title: "When The Light Fades Low", views: 10700, date: "2026-08-22" },
-  { id: "2kUkVGn7EnU", title: "When Your Silence Falls", views: 26000, date: "2026-08-16" },
+  { id: "2kUkVGn7EnU", title: "When Your Silence Falls", views: 26100, date: "2026-08-16" },
   { id: "hybaTkXXGO0", title: "When You Get Close", views: 361, date: "2026-08-16" },
   { id: "8dV9O0uX5U4", title: "I Fell Without Warning", views: 875, date: "2026-07-31" },
   { id: "q0IETOqc9jQ", title: "Every Moment Tied to You", views: 4730, date: "2026-07-17" },
@@ -108,7 +108,7 @@ const english = [
 ];
 
 const spanish = [
-  { id: "RfJJCvH5T1A", title: "Carta Que Nunca Te Di", views: 773, date: "2026-11-27" },
+  { id: "RfJJCvH5T1A", title: "Carta Que Nunca Te Di", views: 778, date: "2026-11-27" },
   { id: "VmzXLEROu7w", title: "Sin Saber Escribir Amor", views: 2300, date: "2026-11-02" },
   { id: "CwFLGK00Q1c", title: "Más Que Palabras", views: 2590, date: "2026-10-20" },
   { id: "_VGZa8cBt6Y", title: "La Fiesta de Mi Corazón", views: 13300, date: "2026-08-30" },
@@ -145,19 +145,19 @@ const spanish = [
 
 // Shorts (lang = hindi | english | spanish)
 const shorts = [
-  { id: "h0cOke7pnpo", title: "Me Cambias el Ritmo", lang: "spanish", views: 3150 },
+  { id: "h0cOke7pnpo", title: "Me Cambias el Ritmo", lang: "spanish", views: 3260 },
   { id: "bf3ALRauSNQ", title: "धड़कनें चुरा के", lang: "hindi", views: 1500 },
-  { id: "BxP8KT5alI0", title: "रेशमी ख़ामोशी", lang: "hindi", views: 255000 },
-  { id: "CecgUhDtrYY", title: "Se Me Olvida el Mundo", lang: "spanish", views: 53100 },
+  { id: "BxP8KT5alI0", title: "रेशमी ख़ामोशी", lang: "hindi", views: 257000 },
+  { id: "CecgUhDtrYY", title: "Se Me Olvida el Mundo", lang: "spanish", views: 54000 },
   { id: "rEwdA3XuVak", title: "एन्ना सोना दिल मेरा", lang: "hindi", views: 2310 },
-  { id: "aN2uXeUJ1Lo", title: "बेफिक्र", lang: "hindi", views: 2380 },
+  { id: "aN2uXeUJ1Lo", title: "बेफिक्र", lang: "hindi", views: 2390 },
   { id: "iftv_O-JT0o", title: "Let Them Talk", lang: "english", views: 2120 },
-  { id: "Ha7rksyo4Tw", title: "इतना भी क्या रूठना", lang: "hindi", views: 346000 },
+  { id: "Ha7rksyo4Tw", title: "इतना भी क्या रूठना", lang: "hindi", views: 349000 },
   { id: "nf9uzYXxIos", title: "Un Refugio", lang: "spanish", views: 29400 },
   { id: "DDEtgiTsSFE", title: "Before the Sky Turns Blue", lang: "english", views: 14900 },
-  { id: "l5qJZ5UKYDY", title: "भीगी भीगी हवा", lang: "hindi", views: 90400 },
-  { id: "TFePDr1p8m8", title: "चुपके से", lang: "hindi", views: 81100 },
-  { id: "mrNzeTfJg1M", title: "Until I See Your Face", lang: "english", views: 6090 },
+  { id: "l5qJZ5UKYDY", title: "भीगी भीगी हवा", lang: "hindi", views: 90500 },
+  { id: "TFePDr1p8m8", title: "चुपके से", lang: "hindi", views: 81200 },
+  { id: "mrNzeTfJg1M", title: "Until I See Your Face", lang: "english", views: 6100 },
   { id: "KdQkjbbwDXc", title: "Mírame Bien", lang: "spanish", views: 8890 },
   { id: "8jfKdEl8UNE", title: "नज़र का जादू", lang: "hindi", views: 4240 },
   { id: "OsY2HR6UunU", title: "Poema De Un Instante", lang: "spanish", views: 4670 },
@@ -183,7 +183,7 @@ const shorts = [
   { id: "S4YhPWF7ZVs", title: "Ay corazón, me tienes temblando", lang: "spanish", views: 22200 },
   { id: "92dgyw4ufeE", title: "Where My Heart Begins", lang: "english", views: 21200 },
   { id: "zpVf_U8F0aQ", title: "शाम की परछाईं", lang: "hindi", views: 23800 },
-  { id: "PS27C7aSlro", title: "Cuando Mi Alma Te Nombra", lang: "spanish", views: 59800 },
+  { id: "PS27C7aSlro", title: "Cuando Mi Alma Te Nombra", lang: "spanish", views: 60100 },
   { id: "CEx6R5HhLUM", title: "रात की रोशनी", lang: "hindi", views: 26400 },
   { id: "AN18ic7QzMw", title: "Something Between Us", lang: "english", views: 18200 },
   { id: "qZ3_gkwzNjE", title: "Cuando Te Acercas", lang: "spanish", views: 31100 },
