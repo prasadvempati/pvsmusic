@@ -3,7 +3,7 @@
 // To hide a video or fix a language/title, edit src/song-overrides.json.
 
 const hindi = [
-  { id: "iMrxssTcrQY", title: "इश्क़ के सुल्तान", views: 398, date: "2026-12-21" },
+  { id: "iMrxssTcrQY", title: "इश्क़ के सुल्तान", views: 402, date: "2026-12-21" },
   { id: "Oz-GJe8lTDg", title: "मुस्कुराने का मौसम", views: 362, date: "2026-12-21" },
   { id: "20xaKZWGC1E", title: "चाहत की चुभन (तेरी बेरी के नीचे)", views: 1320, date: "2026-12-11" },
   { id: "r-GvnBgZ-4I", title: "वहम या सच", views: 1610, date: "2026-12-04" },
@@ -27,7 +27,7 @@ const hindi = [
   { id: "jwBzeVrSxQA", title: "तू ही मेरी आदत", views: 1610, date: "2026-03-18" },
   { id: "6qqtx0AHLhk", title: "तेरे संग बहारें", views: 8750, date: "2026-03-07" },
   { id: "My_1qLF14B0", title: "तेरी आँखों का राज़", views: 2320, date: "2026-02-22" },
-  { id: "qIIUpksQq30", title: "तेरे संग बंधी", views: 973, date: "2026-02-07" },
+  { id: "qIIUpksQq30", title: "तेरे संग बंधी", views: 974, date: "2026-02-07" },
   { id: "i6T7xkorXD0", title: "अब मैं चलूँ", views: 2150, date: "2026-02-03" },
   { id: "as1QFibgV5I", title: "राहें तेरी ओर", views: 1330, date: "2026-01-23" },
   { id: "ScjCHPQegLU", title: "ये रात सुहानी", views: 656, date: "2026-01-14" },
@@ -47,7 +47,7 @@ const hindi = [
 ];
 
 const english = [
-  { id: "atcVriOMUCQ", title: "Who Taught You That?", views: 230, date: "2026-12-25" },
+  { id: "atcVriOMUCQ", title: "Who Taught You That?", views: 236, date: "2026-12-25" },
   { id: "gbb1DPXtgHw", title: "If Someone Like You", views: 950, date: "2026-12-11" },
   { id: "b7jKCzHdxKY", title: "Fire Before It Burned", views: 1230, date: "2026-12-04" },
   { id: "EXSgHfcY3lE", title: "The Way You Look at Me", views: 1640, date: "2026-11-10" },
@@ -111,7 +111,7 @@ const english = [
 ];
 
 const spanish = [
-  { id: "QTDwOvRAAwg", title: "SI TÚ TE ATREVES", views: 281, date: "2026-12-25" },
+  { id: "QTDwOvRAAwg", title: "SI TÚ TE ATREVES", views: 288, date: "2026-12-25" },
   { id: "RfJJCvH5T1A", title: "Carta Que Nunca Te Di", views: 898, date: "2026-11-27" },
   { id: "VmzXLEROu7w", title: "Sin Saber Escribir Amor", views: 2300, date: "2026-11-02" },
   { id: "CwFLGK00Q1c", title: "Más Que Palabras", views: 2600, date: "2026-10-20" },
@@ -149,25 +149,25 @@ const spanish = [
 
 // Shorts (lang = hindi | english | spanish)
 const shorts = [
-  { id: "h0cOke7pnpo", title: "Me Cambias el Ritmo", lang: "spanish", views: 5800 },
+  { id: "h0cOke7pnpo", title: "Me Cambias el Ritmo", lang: "spanish", views: 5900 },
   { id: "bf3ALRauSNQ", title: "धड़कनें चुरा के", lang: "hindi", views: 1690 },
-  { id: "BxP8KT5alI0", title: "रेशमी ख़ामोशी", lang: "hindi", views: 326000 },
-  { id: "CecgUhDtrYY", title: "Se Me Olvida el Mundo", lang: "spanish", views: 64100 },
-  { id: "rEwdA3XuVak", title: "एन्ना सोना दिल मेरा", lang: "hindi", views: 2680 },
+  { id: "BxP8KT5alI0", title: "रेशमी ख़ामोशी", lang: "hindi", views: 327000 },
+  { id: "CecgUhDtrYY", title: "Se Me Olvida el Mundo", lang: "spanish", views: 64500 },
+  { id: "rEwdA3XuVak", title: "एन्ना सोना दिल मेरा", lang: "hindi", views: 2690 },
   { id: "aN2uXeUJ1Lo", title: "बेफिक्र", lang: "hindi", views: 2680 },
-  { id: "iftv_O-JT0o", title: "Let Them Talk", lang: "english", views: 2360 },
-  { id: "Ha7rksyo4Tw", title: "इतना भी क्या रूठना", lang: "hindi", views: 410000 },
+  { id: "iftv_O-JT0o", title: "Let Them Talk", lang: "english", views: 2380 },
+  { id: "Ha7rksyo4Tw", title: "इतना भी क्या रूठना", lang: "hindi", views: 411000 },
   { id: "nf9uzYXxIos", title: "Un Refugio", lang: "spanish", views: 29600 },
   { id: "DDEtgiTsSFE", title: "Before the Sky Turns Blue", lang: "english", views: 15100 },
   { id: "l5qJZ5UKYDY", title: "भीगी भीगी हवा", lang: "hindi", views: 94300 },
   { id: "TFePDr1p8m8", title: "चुपके से", lang: "hindi", views: 82300 },
-  { id: "mrNzeTfJg1M", title: "Until I See Your Face", lang: "english", views: 6270 },
+  { id: "mrNzeTfJg1M", title: "Until I See Your Face", lang: "english", views: 6280 },
   { id: "KdQkjbbwDXc", title: "Mírame Bien", lang: "spanish", views: 8990 },
   { id: "8jfKdEl8UNE", title: "नज़र का जादू", lang: "hindi", views: 4330 },
   { id: "OsY2HR6UunU", title: "Poema De Un Instante", lang: "spanish", views: 4740 },
   { id: "abjfQNKYsTk", title: "Stay till the Morning", lang: "english", views: 16400 },
   { id: "AgYfJo7vKDE", title: "When You Light the Sky", lang: "english", views: 50700 },
-  { id: "3xtZ51InKys", title: "Tus miradas me encienden el alma", lang: "spanish", views: 4920 },
+  { id: "3xtZ51InKys", title: "Tus miradas me encienden el alma", lang: "spanish", views: 4930 },
   { id: "3wNiBOtOOpA", title: "Dime por qué", lang: "spanish", views: 4320 },
   { id: "Xp7lmDbeSm0", title: "ख़त नहीं, दिल भेजूँ", lang: "hindi", views: 365000 },
   { id: "-Bv5KAiw_g4", title: "Without You, I Am Empty", lang: "english", views: 5410 },
@@ -187,7 +187,7 @@ const shorts = [
   { id: "S4YhPWF7ZVs", title: "Ay corazón, me tienes temblando", lang: "spanish", views: 22200 },
   { id: "92dgyw4ufeE", title: "Where My Heart Begins", lang: "english", views: 21300 },
   { id: "zpVf_U8F0aQ", title: "शाम की परछाईं", lang: "hindi", views: 23800 },
-  { id: "PS27C7aSlro", title: "Cuando Mi Alma Te Nombra", lang: "spanish", views: 67900 },
+  { id: "PS27C7aSlro", title: "Cuando Mi Alma Te Nombra", lang: "spanish", views: 68300 },
   { id: "CEx6R5HhLUM", title: "रात की रोशनी", lang: "hindi", views: 26400 },
   { id: "AN18ic7QzMw", title: "Something Between Us", lang: "english", views: 18200 },
   { id: "qZ3_gkwzNjE", title: "Cuando Te Acercas", lang: "spanish", views: 31100 },
@@ -287,7 +287,7 @@ const shorts = [
   { id: "QtXzsp36Eq8", title: "Caundo el Cielo dijo Nuestro Amor", lang: "spanish", views: 3600 },
   { id: "5FkJ-0FFbO0", title: "This is Our Night", lang: "english", views: 4620 },
   { id: "IcvPwX9XR0Y", title: "Echoes of You", lang: "english", views: 3730 },
-  { id: "RCryiJGbXGc", title: "Pieces of Us", lang: "english", views: 4050 },
+  { id: "RCryiJGbXGc", title: "Pieces of Us", lang: "english", views: 4060 },
   { id: "eFOZypTzqoY", title: "Forever in Your Arms", lang: "english", views: 7390 },
 ];
 
